@@ -1,2 +1,2 @@
 print("Hellow git hub")
-print("I am leaarning python")
+print("I am learning python")
